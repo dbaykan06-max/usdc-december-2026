@@ -11,7 +11,7 @@ Ethereum transactions from the BigQuery public dataset (crypto_ethereum), Novemb
 I calculated the daily share of transactions sent directly to the USDC contract. I compared December 5 with three other Saturdays (November 28, December 12 and 19). My threshold was a difference of at least 1 percentage point.
 
 ## Findings
-USDC's share was 9.63% on December 5, compared with an average of 7.85% on the other Saturdays (+1.78 points).
+USDC's share was 9.63% on December 5, compared with an average of 7.85% on the other Saturdays (+1.78 points). USDC's share rose by 1.78 percentage points, a relative increase of about 23%.
 
 ## Limitations
 - The sample is small: only three comparison days.
